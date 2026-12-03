@@ -3,11 +3,11 @@ title: skillify
 description: Extract a repeatable workflow from the current session into a reusable SKILL.md.
 ---
 
-Part of the [ACED plugin](/aced/overview/) — see that page for install instructions.
+Part of the [ACED plugin](/cyberplace/aced/overview/) — see that page for install instructions.
 
 **Trigger:** "skillify this", "make this reusable", "turn what we just did into a skill"
 
-Analyzes what actually happened in the session and generalizes it into a `SKILL.md`. Different from [`define-skill`](/aced/define-skill/), which scaffolds from a blank template.
+Analyzes what actually happened in the session and generalizes it into a `SKILL.md`. Different from [`define-skill`](/cyberplace/aced/define-skill/), which scaffolds from a blank template.
 
 ## When to use
 
@@ -32,4 +32,4 @@ npx skills add cyberuni/cyberplace --skill skillify -g
 ## Related
 
 - `improve-skill` (`aced` plugin) — validates the drafted skill
-- [Skill Design governance](/governances/skill-design/) — the authoring rules this skill applies
+- [Skill Design governance](/cyberplace/governances/skill-design/) — the authoring rules this skill applies

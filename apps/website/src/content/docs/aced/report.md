@@ -3,7 +3,7 @@ title: report
 description: Project-wide health dashboard across all ACED eval suites — pass rates, trends, and what needs attention.
 ---
 
-Part of the [ACED plugin](/aced/overview/) — see that page for install instructions.
+Part of the [ACED plugin](/cyberplace/aced/overview/) — see that page for install instructions.
 
 **Trigger:** the user wants a project-wide health summary of all ACED eval suites — pass rates, trends, and which agent configurations need attention
 
@@ -28,7 +28,7 @@ Generates a project-wide health dashboard across all eval suites.
 
 ## Next actions suggested
 
-- `critical` / `trending-down` → run [`improve`](/aced/improve/)
-- `degraded` → run [`run`](/aced/run/) for details, then [`improve`](/aced/improve/)
-- `no-data` → run [`run`](/aced/run/)
-- `healthy` with no trend data → run [`add-scenario`](/aced/add-scenario/) to expand coverage
+- `critical` / `trending-down` → run [`improve`](/cyberplace/aced/improve/)
+- `degraded` → run [`run`](/cyberplace/aced/run/) for details, then [`improve`](/cyberplace/aced/improve/)
+- `no-data` → run [`run`](/cyberplace/aced/run/)
+- `healthy` with no trend data → run [`add-scenario`](/cyberplace/aced/add-scenario/) to expand coverage

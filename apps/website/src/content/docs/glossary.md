@@ -15,7 +15,7 @@ A model augmented with tools and instructions that can take actions — read fil
 
 ## Agent harness
 
-The application or CLI that wraps the model and makes it an agent — Claude Code, Cursor, Codex CLI, Windsurf. The harness provides the tool set, loads [agent configuration](/agent-configuration/overview/), manages the session, and surfaces the interface to the user.
+The application or CLI that wraps the model and makes it an agent — Claude Code, Cursor, Codex CLI, Windsurf. The harness provides the tool set, loads [agent configuration](/cyberplace/agent-configuration/overview/), manages the session, and surfaces the interface to the user.
 
 Different harnesses support different features. A skill that works in Claude Code may behave differently in Cursor. See [Commands](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/commands/) for a harness compatibility example.
 
@@ -29,7 +29,7 @@ One continuous conversation between a user and an agent harness. Sessions start 
 
 ## Context window
 
-The total amount of text (measured in tokens) the model can see at once — the conversation history, loaded instructions, tool results, and current message. When the window fills, older content is summarized or dropped. Keeping [agent configuration](/agent-configuration/overview/) concise preserves space for actual work.
+The total amount of text (measured in tokens) the model can see at once — the conversation history, loaded instructions, tool results, and current message. When the window fills, older content is summarized or dropped. Keeping [agent configuration](/cyberplace/agent-configuration/overview/) concise preserves space for actual work.
 
 ## Token
 
@@ -45,7 +45,7 @@ An observable event or output that indicates something happened — a hook firin
 
 ## Hook
 
-A shell command registered to fire when a specific agent event occurs — session start, before a tool call, after a response. Hooks inject always-on behavior without requiring the model to remember to do it. See [Commit Discipline](/disciplines/commit-discipline/) for a concrete example.
+A shell command registered to fire when a specific agent event occurs — session start, before a tool call, after a response. Hooks inject always-on behavior without requiring the model to remember to do it. See [Commit Discipline](/cyberplace/disciplines/commit-discipline/) for a concrete example.
 
 ## Skill
 
@@ -53,7 +53,7 @@ A reusable, on-demand workflow the agent loads when it matches a situation. Defi
 
 ## Discipline
 
-A class of always-on behavioral rules that shape how any agent (main or sub) operates — not loaded on demand, always active via any channel (hooks, `AGENTS.md`, or agent definitions). [Commit Discipline](/disciplines/commit-discipline/) is an example: rules about when and how to commit that apply in every session.
+A class of always-on behavioral rules that shape how any agent (main or sub) operates — not loaded on demand, always active via any channel (hooks, `AGENTS.md`, or agent definitions). [Commit Discipline](/cyberplace/disciplines/commit-discipline/) is an example: rules about when and how to commit that apply in every session.
 
 Discipline and [Governance](#governance) are verified the same way: give the agent a scenario and observe what it does. The distinction is not how you test them — it is *when* the rule is active (always vs on demand) and *what kind of content* it encodes (cross-cutting habits vs domain-specific normative rules). See [Disciplines](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/disciplines/).
 
@@ -73,4 +73,4 @@ Governance and [Discipline](#discipline) are verified the same way: give the age
 
 ## ADR
 
-Architecture Decision Record. A frozen document that records *why* a decision was made — context, trade-offs, rejected options. Written for humans, not agents. See [ADRs](/concepts/adrs/).
+Architecture Decision Record. A frozen document that records *why* a decision was made — context, trade-offs, rejected options. Written for humans, not agents. See [ADRs](/cyberplace/concepts/adrs/).

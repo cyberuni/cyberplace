@@ -36,7 +36,7 @@ npx cyberplace@latest --help
 | -------- | ------- |
 | **Scripts / manual CLI** | `npx cyberplace@$(npm view cyberplace version) <subcommand>` |
 | **`init` skill** | The skill resolves semver on first use and pins it. |
-| **Skill content (`SKILL.md`)** | Not pinned by the CLI — see [Supply Chain](/getting-started/supply-chain/). |
+| **Skill content (`SKILL.md`)** | Not pinned by the CLI — see [Supply Chain](/cyberplace/getting-started/supply-chain/). |
 
 ## Getting started with `init`
 
@@ -67,4 +67,4 @@ If `AGENTS.md` already exists, the skill compares proposed changes and asks befo
 
 ### 2. Commit discipline
 
-The `init-commit-discipline` and `commit` skills are retired. For commit rules enforced every session, install the [`repobuddy`](https://github.com/repobuddy/repobuddy) plugin (4.6.0+) and run `/repobuddy:repo enhance`; use `repobuddy:commit` as the commit helper. See [Commit Discipline](/disciplines/commit-discipline/).
+The `init-commit-discipline` and `commit` skills are retired. For commit rules enforced every session, install the [`repobuddy`](https://github.com/repobuddy/repobuddy) plugin (4.6.0+) and run `/repobuddy:repo enhance`; use `repobuddy:commit` as the commit helper. See [Commit Discipline](/cyberplace/disciplines/commit-discipline/).
