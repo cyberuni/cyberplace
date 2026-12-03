@@ -3,24 +3,11 @@ title: Agent Configuration
 description: What agent configuration is — the collective term for all instructions an agent runtime loads to shape behavior.
 ---
 
-**Agent configuration** is the collective term for [agent instructions](../instructions.md) and settings for agent harness.
+**Agent configuration** is the collective term for [agent instructions](#agent-instructions) and settings for agent harness.
 
 ## Agent instructions
 
-**Agent instructions** are prose that agent reads and follows.
-
-Well written agent instructions make a huge difference. So it is important to understand how to write good agent instructions. A few qualities matter most:
-
-| Topic | What it's about |
-| ----- | ---------------- |
-| **[Purpose](/agent-configuration/instruction-purpose/)** | What the block is *for* — procedure, criteria, policy, reference, menu, tone, or structure. Mismatched purpose is the most common source of confused instructions. |
-| **Word choice** | Precise, unambiguous terms. Hedge words ("try to", "consider", "usually") give the model room to skip the instruction; state the rule as a fact. |
-| **Tone** | The manner of address — formal, casual, terse — separate from what's actually being said. Two instructions can carry identical content in different tones. |
-| **Grammar** | Mood should match purpose: imperative ("Run the tests") for procedure, declarative ("The build output lives in `dist/`") for reference. |
-| **Specificity** | Concrete thresholds and examples beat vague guidance — "cap lists at 5 items" over "keep it short." |
-| **Structure** | Headings and formatting that signal purpose at a glance; scannable lists over dense prose paragraphs. |
-
-Purpose has its own page because it's the axis with the most nuance and the most room for error; the rest are noted here for now.
+**Agent instructions** are prose that agent reads and follows. They are described on the [cyber-agentkit docs site](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/overview/), together with their [purpose](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/instruction-purpose/), [target](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/instruction-target/), and the [kinds of skill](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/overview/).
 
 ## Agent settings
 
