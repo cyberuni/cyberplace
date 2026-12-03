@@ -49,6 +49,6 @@ Permissions bundled in an agent definition travel with the agent — installing 
 
 ## Related
 
-- [Constraints](/concepts/constraints/) — behavioral limits that complement permissions
+- [Constraints](/cyberplace/concepts/constraints/) — behavioral limits that complement permissions
 - [Persona](https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/persona/) — the agent definition that bundles permissions
-- [Agent Configuration](/agent-configuration/overview/) — full picture of what shapes agent behavior
+- [Agent Configuration](/cyberplace/agent-configuration/overview/) — full picture of what shapes agent behavior

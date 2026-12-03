@@ -2,6 +2,7 @@
 import starlight from "@astrojs/starlight";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
+import starlightLinksValidator from "starlight-links-validator";
 
 export default defineConfig({
   site: "https://cyberuni.github.io",
@@ -41,6 +42,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "cyberplace",
+      plugins: [starlightLinksValidator()],
       description:
         "Opinionated skills, hooks, and workflows for AI agents — Claude Code, Cursor, Codex, and others.",
       social: [

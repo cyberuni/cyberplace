@@ -44,4 +44,4 @@ Then use it from `package.json` scripts:
 ## Requirements
 
 - Node.js >= 22
-- A `.plugin/plugin.json` at the plugin root (see [Introduction](/getting-started/introduction/))
+- A `.plugin/plugin.json` at the plugin root (see [Introduction](/cyberplace/getting-started/introduction/))

@@ -5,7 +5,7 @@ description: What governances are, how to load them, and how they differ from di
 
 **Governances** are version-pinned, auditable agent-tool contracts shipped with the `cyberplace` npm package. They are frozen to the installed version and loaded on demand via the CLI.
 
-**Disciplines** (e.g. commit discipline) are a separate layer — session-scoped rules injected by hooks. See [Commit Discipline](/disciplines/commit-discipline/).
+**Disciplines** (e.g. commit discipline) are a separate layer — session-scoped rules injected by hooks. See [Commit Discipline](/cyberplace/disciplines/commit-discipline/).
 
 ## Loading governances
 
@@ -28,11 +28,11 @@ Always pin an exact version: `npx cyberplace@$(npm view cyberplace version) …`
 
 | Name | Purpose |
 | ---- | ------- |
-| [skill-design](/governances/skill-design/) | Rules for authoring `SKILL.md` files |
-| [skill-repo-structure](/governances/skill-repo-structure/) | Rules for organizing a skill library repository |
-| [agent-tool-output](/governances/agent-tool-output/) | Output rules for scripts, hooks, and CLIs that agents invoke |
-| [cli-resolution](/governances/cli-resolution/) | Strategy for invoking a Node CLI that may be global, repo-local, or absent |
-| [universal-plugin](/governances/universal-plugin/) | Format spec for plugins that work across Claude Code, Cursor, and Codex |
+| [skill-design](/cyberplace/governances/skill-design/) | Rules for authoring `SKILL.md` files |
+| [skill-repo-structure](/cyberplace/governances/skill-repo-structure/) | Rules for organizing a skill library repository |
+| [agent-tool-output](/cyberplace/governances/agent-tool-output/) | Output rules for scripts, hooks, and CLIs that agents invoke |
+| [cli-resolution](/cyberplace/governances/cli-resolution/) | Strategy for invoking a Node CLI that may be global, repo-local, or absent |
+| [universal-plugin](/cyberplace/governances/universal-plugin/) | Format spec for plugins that work across Claude Code, Cursor, and Codex |
 
 ## Authoring rules
 

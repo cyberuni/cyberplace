@@ -15,7 +15,7 @@ description: What agent configuration is — the collective term for all instruc
 
 | Topic | What it's about |
 | ----- | ---------------- |
-| **[Permissions](/concepts/permissions/)** | Allow/deny/ask lists for tools, set in `settings.json`'s `permissions` block. Enforced by the harness regardless of what any instruction says. |
+| **[Permissions](/cyberplace/concepts/permissions/)** | Allow/deny/ask lists for tools, set in `settings.json`'s `permissions` block. Enforced by the harness regardless of what any instruction says. |
 | **Hooks** | Shell commands registered against lifecycle events (`SessionStart`, `PermissionRequest`, etc.) in `settings.json`'s `hooks` block. Runs deterministically, with no model tokens spent. |
 | **Environment & model defaults** | `env` vars injected into every session, and a default model/effort for the project — set once instead of repeated per invocation. |
 | **Project vs. user scope** | `.claude/settings.json` (repo-local, shared with the team) layers under `~/.claude/settings.json` (personal, applies everywhere). The same project/user split shows up in every harness below. |

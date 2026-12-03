@@ -3,7 +3,7 @@ title: Commit Discipline
 description: Rules for disciplined commits in AI-agent workflows — unit of work, Conventional Commits, and session hooks.
 ---
 
-Commit discipline is a session-scoped layer injected into `AGENTS.md` and reinforced by SessionStart hooks. It differs from [governances](/governances/overview/) — disciplines are always-on rules the agent follows every session, not reference standards loaded on demand.
+Commit discipline is a session-scoped layer injected into `AGENTS.md` and reinforced by SessionStart hooks. It differs from [governances](/cyberplace/governances/overview/) — disciplines are always-on rules the agent follows every session, not reference standards loaded on demand.
 
 ## What it is
 
@@ -83,4 +83,4 @@ After upgrading `cyberplace`, re-run `hook register` with the new exact version 
 
 - `/repobuddy:repo enhance` ([repobuddy](https://github.com/repobuddy/repobuddy)) — adds the Commit Discipline section to `AGENTS.md`
 - `repobuddy:commit` ([repobuddy](https://github.com/repobuddy/repobuddy)) — commit helper
-- [hook CLI](/cli/hook/) — `hook register` and `hook run` commands
+- [hook CLI](/cyberplace/cli/hook/) — `hook register` and `hook run` commands

@@ -21,10 +21,10 @@ npx cyberplace@$(npm view cyberplace version) <command>
 
 | Command | Purpose |
 | ------- | ------- |
-| [`audit`](/cli/audit/) | Validate skills against structural, quality, and security checks |
-| [`governance`](/cli/governance/) | List and display version-pinned governance documents |
-| [`hook`](/cli/hook/) | Register and run SessionStart instruction hooks |
-| [`skill`](/cli/skill/) | List, validate, and repair skills |
+| [`audit`](/cyberplace/cli/audit/) | Validate skills against structural, quality, and security checks |
+| [`governance`](/cyberplace/cli/governance/) | List and display version-pinned governance documents |
+| [`hook`](/cyberplace/cli/hook/) | Register and run SessionStart instruction hooks |
+| [`skill`](/cyberplace/cli/skill/) | List, validate, and repair skills |
 
 ## Output formats
 

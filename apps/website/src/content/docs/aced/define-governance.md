@@ -3,7 +3,7 @@ title: define-governance
 description: Create or improve a governance file — a reference-only rule set other skills or agents load on demand.
 ---
 
-Part of the [ACED plugin](/aced/overview/) — see that page for install instructions.
+Part of the [ACED plugin](/cyberplace/aced/overview/) — see that page for install instructions.
 
 **Trigger:** "create a governance", "write governance rules", "define standards", "add criteria for", "make a reference skill", "create a rule set for agents to follow"
 
@@ -17,7 +17,7 @@ Creates or improves a governance file — a reference-only skill that encodes cr
 | Triggered by | Explicit load | User situation matching `description:` |
 | Body style | Normative rules, checklists, rubrics | Numbered steps, decision logic |
 
-If the content is *what to enforce*, it's a governance file; if it's *how to do something*, route to [`define-skill`](/aced/define-skill/) instead.
+If the content is *what to enforce*, it's a governance file; if it's *how to do something*, route to [`define-skill`](/cyberplace/aced/define-skill/) instead.
 
 ## What it does
 
@@ -29,4 +29,4 @@ If the content is *what to enforce*, it's a governance file; if it's *how to do 
 
 ## Next step
 
-Run [`sdd:start-mission`](/sdd/overview/) to spec and eval the governance file; the conductor resolves the ACED roles automatically.
+Run [`sdd:start-mission`](/cyberplace/sdd/overview/) to spec and eval the governance file; the conductor resolves the ACED roles automatically.

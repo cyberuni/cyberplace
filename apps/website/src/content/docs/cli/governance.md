@@ -48,7 +48,7 @@ npx cyberplace@<version> governance show skill-design --format json
 | `cli-resolution` | Rules for invoking a Node CLI from a skill |
 | `universal-plugin` | Format spec for plugins that work across Claude Code, Cursor, and Codex |
 
-See the [Governances section](/governances/overview/) for full details on each.
+See the [Governances section](/cyberplace/governances/overview/) for full details on each.
 
 ## Versioning
 

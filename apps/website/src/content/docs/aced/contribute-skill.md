@@ -3,7 +3,7 @@ title: contribute-skill
 description: Contribute a local improvement to an installed skill back to its source repo via PR.
 ---
 
-Part of the [ACED plugin](/aced/overview/) — see that page for install instructions.
+Part of the [ACED plugin](/cyberplace/aced/overview/) — see that page for install instructions.
 
 **Trigger:** "send this skill fix upstream", "contribute this back", "open a PR for my skill change"
 
@@ -32,5 +32,5 @@ npx skills add cyberuni/cyberplace --skill contribute-skill -g
 
 ## Related
 
-- [skillify](/aced/skillify/) — generalizes a session workflow into a new skill (this skill contributes an existing one upstream)
+- [skillify](/cyberplace/aced/skillify/) — generalizes a session workflow into a new skill (this skill contributes an existing one upstream)
 - `improve-skill` (`aced` plugin) — validate before opening the PR
