@@ -18,6 +18,17 @@ export default defineConfig({
     "/motive-model/scenarios": "https://cyber-uni.github.io/civitas/motive-model/scenarios/",
     "/motive-model/recursion": "https://cyber-uni.github.io/civitas/motive-model/recursion/",
     "/motive-model/glossary": "https://cyber-uni.github.io/civitas/motive-model/glossary/",
+    // The instruction and skill-kind pages moved to cyber-agentkit; keep the old URLs working.
+    "/agent-configuration/instruction-purpose": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/instruction-purpose/",
+    "/agent-configuration/instruction-target": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/instruction-target/",
+    "/agent-configuration/skills/overview": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/overview/",
+    "/agent-configuration/skills/responsibility": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/responsibility/",
+    "/agent-configuration/skills/commands": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/commands/",
+    "/agent-configuration/skills/direct-skill": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/direct-skill/",
+    "/agent-configuration/skills/gateway-skill": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/gateway-skill/",
+    "/agent-configuration/skills/persona": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/persona/",
+    "/agent-configuration/skills/governances": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/governances/",
+    "/agent-configuration/skills/disciplines": "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/skills/disciplines/",
   },
   vite: {
     plugins: [tailwindcss()],
@@ -57,48 +68,8 @@ export default defineConfig({
           items: [
             { label: "Overview", slug: "agent-configuration/overview" },
             {
-              label: "Instructions",
-              items: [
-                {
-                  label: "Purpose",
-                  slug: "agent-configuration/instruction-purpose",
-                },
-                {
-                  label: "Target",
-                  slug: "agent-configuration/instruction-target",
-                },
-              ],
-            },
-            {
-              label: "Skills",
-              items: [
-                {
-                  label: "Overview",
-                  slug: "agent-configuration/skills/overview",
-                },
-                {
-                  label: "Responsibility",
-                  slug: "agent-configuration/skills/responsibility",
-                },
-                { label: "Commands", slug: "agent-configuration/skills/commands" },
-                {
-                  label: "Direct Invocation Skill",
-                  slug: "agent-configuration/skills/direct-skill",
-                },
-                {
-                  label: "Gateway Skill",
-                  slug: "agent-configuration/skills/gateway-skill",
-                },
-                { label: "Persona", slug: "agent-configuration/skills/persona" },
-                {
-                  label: "Governances",
-                  slug: "agent-configuration/skills/governances",
-                },
-                {
-                  label: "Disciplines",
-                  slug: "agent-configuration/skills/disciplines",
-                },
-              ],
+              label: "Instructions and skills (moved to cyber-agentkit)",
+              link: "https://cyber-uni.github.io/cyber-agentkit/agent-configuration/overview/",
             },
           ],
         },
