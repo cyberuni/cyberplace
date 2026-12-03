@@ -6,6 +6,19 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://cyberuni.github.io",
   base: "/cyberplace/",
+  redirects: {
+    // The Motive Model moved to civitas; keep the old URLs working.
+    "/motive-model": "https://cyber-uni.github.io/civitas/motive-model/",
+    "/motive-model/overview": "https://cyber-uni.github.io/civitas/motive-model/overview/",
+    "/motive-model/positions-are-not-roles": "https://cyber-uni.github.io/civitas/motive-model/positions-are-not-roles/",
+    "/motive-model/four-actors": "https://cyber-uni.github.io/civitas/motive-model/four-actors/",
+    "/motive-model/faces-and-the-gate": "https://cyber-uni.github.io/civitas/motive-model/faces-and-the-gate/",
+    "/motive-model/delegates-and-surfaces": "https://cyber-uni.github.io/civitas/motive-model/delegates-and-surfaces/",
+    "/motive-model/variants": "https://cyber-uni.github.io/civitas/motive-model/variants/",
+    "/motive-model/scenarios": "https://cyber-uni.github.io/civitas/motive-model/scenarios/",
+    "/motive-model/recursion": "https://cyber-uni.github.io/civitas/motive-model/recursion/",
+    "/motive-model/glossary": "https://cyber-uni.github.io/civitas/motive-model/glossary/",
+  },
   vite: {
     plugins: [tailwindcss()],
     server: {
@@ -90,30 +103,8 @@ export default defineConfig({
           ],
         },
         {
-          label: "The Motive Model",
-          items: [
-            { label: "Overview", slug: "motive-model/overview" },
-            {
-              label: "Positions Are Not Roles",
-              slug: "motive-model/positions-are-not-roles",
-            },
-            { label: "The Four Actors", slug: "motive-model/four-actors" },
-            {
-              label: "Two Faces and the Gate",
-              slug: "motive-model/faces-and-the-gate",
-            },
-            {
-              label: "Delegates and Surfaces",
-              slug: "motive-model/delegates-and-surfaces",
-            },
-            {
-              label: "Variants and How People Grow",
-              slug: "motive-model/variants",
-            },
-            { label: "Scenarios", slug: "motive-model/scenarios" },
-            { label: "Recursion", slug: "motive-model/recursion" },
-            { label: "Glossary", slug: "motive-model/glossary" },
-          ],
+          label: "The Motive Model (moved to civitas)",
+          link: "https://cyber-uni.github.io/civitas/motive-model/",
         },
         {
           label: "SDD Workflow",
