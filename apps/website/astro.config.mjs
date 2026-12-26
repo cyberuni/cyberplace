@@ -6,7 +6,8 @@ import starlightLinksValidator from "starlight-links-validator";
 
 export default defineConfig({
   site: "https://cyberuni.github.io",
-  base: "/cyberplace/",
+  // A PR preview builds under its own base, passed in SITE_BASE. The workflow moves hard-coded links there.
+  base: process.env.SITE_BASE ?? "/cyberplace/",
   redirects: {
     // The Motive Model moved to civitas; keep the old URLs working.
     "/motive-model": "https://cyber-uni.github.io/civitas/motive-model/",
@@ -42,7 +43,8 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "cyberplace",
-      plugins: [starlightLinksValidator()],
+      // It runs inside the build, before the preview workflow moves links into the preview, so a preview skips it.
+      plugins: process.env.SITE_BASE ? [] : [starlightLinksValidator()],
       description:
         "Opinionated skills, hooks, and workflows for AI agents — Claude Code, Cursor, Codex, and others.",
       social: [
